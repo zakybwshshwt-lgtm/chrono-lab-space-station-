@@ -1,7 +1,5 @@
 body {
 
-    body {
-
     margin: 0;
 
     padding: 0;
@@ -21,6 +19,8 @@ body {
     justify-content: center;
 
     align-items: center;
+
+}
 
 }
 
@@ -140,7 +140,7 @@ button:hover {
 
 #pageImage {
 
-    width: 100cap;
+    width: 100%;
 
     max-height: 650px;
 
@@ -148,7 +148,6 @@ button:hover {
 
     border-radius: 15px;
 
-}
 
 
 
@@ -427,52 +426,57 @@ body::before {
 
 
 
-@keyframes correctEffect {
+/* 📱 Mobile Responsive */
+@media (max-width: 768px) {
 
-    0% {
-        background: transparent;
+    body {
+        margin: 0;
+        padding: 10px;
+        overflow-x: hidden;
     }
 
-
-    50% {
-        background: rgba(0,255,0,0.3);
-        transform: scale(1.05);
+    .container,
+    .game-container,
+    .main-container {
+        width: 100% !important;
+        max-width: 100% !important;
+        padding: 10px !important;
+        box-sizing: border-box;
     }
 
-
-    100% {
-        background: transparent;
-        transform: scale(1);
+    img {
+        max-width: 100% !important;
+        height: auto !important;
     }
 
-}
-
-
-
-@keyframes wrongEffect {
-
-    0% {
-        transform: translateX(0);
+    h1 {
+        font-size: 24px !important;
+        text-align: center;
     }
 
-
-    25% {
-        transform: translateX(-15px);
+    h2 {
+        font-size: 20px !important;
     }
 
-
-    50% {
-        transform: translateX(15px);
+    .story-box,
+    .question-box,
+    .answers-box {
+        width: 100% !important;
+        box-sizing: border-box;
+        font-size: 16px;
     }
 
-
-    75% {
-        transform: translateX(-15px);
+    button {
+        width: 100%;
+        max-width: 300px;
+        font-size: 16px;
+        padding: 12px;
+        margin: 8px auto;
+        display: block;
     }
 
-
-    100% {
-        transform: translateX(0);
+    .answers button {
+        width: 100%;
     }
 
 }
