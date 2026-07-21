@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Chrono-Lab Space Station</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<audio id="correctSound">
+    <source src="correct.mp3" type="audio/mpeg">
+</audio>
+
+<audio id="wrongSound">
+    <source src="wrong.mp3" type="audio/mpeg">
+</audio>
+<audio id="correctSound">
+    <source src="correct.mp3" type="audio/mpeg">
+</audio>
+<body>
+
+
+<div class="game-container">
+
+
+    <div id="start-screen">
+
+
+        <h1>🚀 Chrono-Lab Space Station</h1>
+
+
+        <p>
+            Restore the Master Time Crystal by exploring the 9 space zones!
+        </p>
+
+
+        <div class="space-map">
+
+
+            <div class="zone active" id="zone1">
+                🚀 Zone 1
+            </div>
+
+
+            <div class="zone locked" id="zone2">
+                🔒 Zone 2
+            </div>
+
+
+            <div class="zone locked" id="zone3">
+                🔒 Zone 3
+            </div>
+
+
+            <div class="zone locked" id="zone4">
+                🔒 Zone 4
+            </div>
+
+
+            <div class="zone locked" id="zone5">
+                🔒 Zone 5
+            </div>
+
+
+            <div class="zone locked" id="zone6">
+                🔒 Zone 6
+            </div>
+
+
+            <div class="zone locked" id="zone7">
+                🔒 Zone 7
+            </div>
+
+
+            <div class="zone locked" id="zone8">
+                🔒 Zone 8
+            </div>
+
+
+            <div class="zone locked" id="zone9">
+                🔒 Zone 9
+            </div>
+
+
+        </div>
+
+
+
+        <button onclick="startGame()">
+            🚀 START MISSION
+        </button>
+
+
+    </div>
+
+
+
+
+
+    <div id="game-box" style="display:none;">
+
+
+        <h1>🚀 Chrono-Lab Space Station</h1>
+
+
+
+        <img id="pageImage" src="zone0.png" alt="Space Zone">
+
+
+
+        <button class="audio-btn" onclick="speakStory()">
+            🔊 Play Story
+        </button>
+
+
+
+        <div id="story" class="story-box"></div>
+
+
+        <div id="question" class="question-box"></div>
+
+
+        <div id="answers" class="answers-box"></div>
+
+
+        <div id="message"></div>
+
+
+
+        <div id="score">
+            Score: 0
+        </div>
+
+
+
+        <div id="crystals">
+    💎 Crystals: 5
+</div>
+
+
+</div>
+
+
+<div id="fail-screen" style="display:none;">
+
+    <h2>🚨 MISSION FAILED 🚨</h2>
+
+    <p>Your crystals are gone.</p>
+
+    <p>The Master Time Crystal is still locked.</p>
+
+    <button onclick="restartMission()">
+        🚀 Restart Mission
+    </button>
+
+</div>
+
+
+</div>
+
+
+<script src="data.js"></script>
+
+<script src="script.js"></script>
