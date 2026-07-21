@@ -177,47 +177,34 @@ function speakStory(){
 
     let text = document.getElementById("story").textContent;
 
-
     if('speechSynthesis' in window){
-
 
         window.speechSynthesis.cancel();
 
-
         let speech = new SpeechSynthesisUtterance(text);
 
+        speech.lang = "en-US";
+        speech.volume = 1;
+        speech.rate = 0.8;
+        speech.pitch = 1;
 
         let voices = window.speechSynthesis.getVoices();
 
+        if (voices.length > 0) {
 
-        let englishVoice = voices.find(voice =>
-            voice.lang.startsWith("en")
-        );
+            let voice = voices.find(v => v.lang.includes("en"));
 
-
-        if(englishVoice){
-
-            speech.voice = englishVoice;
+            if (voice) {
+                speech.voice = voice;
+            }
 
         }
 
-
-        speech.lang = "en-US";
-
-        speech.volume = 1;
-
-        speech.rate = 0.8;
-
-        speech.pitch = 1;
-
-
         window.speechSynthesis.speak(speech);
-
 
     }
 
 }
-
 
 
 
